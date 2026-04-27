@@ -1,0 +1,59 @@
+body {
+background: #d9cfc6;
+font-family: 'Times New Roman';
+}
+h1 {
+text-align: center;
+font-size: 12px;
+background :white;
+width : 600px;
+margin : auto;
+}
+table {
+border-collapse: collapse;
+width: 600px;
+margin: auto;
+background: white;
+text-align: center;
+font-size: 12px;
+border:2px ridge #c8c8c8;
+}
+th{
+border: 2px ridge #c8c8c8;
+width: 90px;
+}
+
+td{
+height : 30px;
+border: 2px ridge #c8c8c8;
+width: 90px;
+}
+th {
+background-color: #f2f2f2;
+}
+.left{
+text-align: left;
+padding-left:8px;
+}
+
+.green{
+background-color: #00E2AA;
+}
+
+.blue{
+background-color: #40eedc;
+}
+
+.yellow{
+background-color: yellow;
+}
+
+.jam{
+width: 120px;
+height: 40px;
+}
+
+.ishoma{
+height: 30px;
+background-color: yellow;
+}
